@@ -1,0 +1,8 @@
+openpyxl
+openai
+pandas
+matplotlib
+seaborn
+scipy
+statsmodels
+python-docx

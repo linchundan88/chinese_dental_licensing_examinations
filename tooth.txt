@@ -1,0 +1,71 @@
+部位记录法：又称Palmer牙位表示法，用象限符号和一个阿拉伯数字记录。
+1.部位记录法：这是最常用的记录方法，用“+”符号将上下牙弓分为上、下、左、右四个区。每区用阿拉伯数字1~8分别依次代表恒牙的中切牙至第三磨牙，其中牙位越靠近中线，数字越小。用罗马数字I~V分别代表每区的乳中切牙至第二乳磨牙。
+
+A、B、C、D分别代表右上、左上、右下、左下颌
+
+
+Palmer记录法（分区符号法）
+
+部位记录法  直观显示牙齿位置，常用于正畸领域；但书写复杂，易混淆。
+右上┘  A  上颌右侧
+左上└  B  上颌左侧
+右下┐  C  下颌右侧
+左下┌  D  下颌左侧
+⏌⎿ ⏋ ⎾
+𬌗
+ box-drawing characters  ┘└ ┐┌
+
+十十
+++
+
+牙齿从中门齿到最后的臼齿1-8（恒牙）或者A-E（乳牙）
+
+
+部位记录法 (Palmer notation) (又称符号法)
+
+In Palmer notation, the upper left quadrant is represented by a reversed L-shaped symbol (└) enclosing the tooth number (1-8 for adults) or letter (A-E for children).
+⎿1 4⏌ 4⏋ ⎾1
+One advantage of Palmer notation is that it can produce a very graphical image
+
+
+With the move from written dental notes to electronic records, some difficulty in reproducing the symbols has been encountered.[4] On a standard keyboard 'slash' and 'backslash' may be used as a crude approximation to the symbols with numbers placed before or afterwards; hence 3/ is 3⏌ and /5 is ⎾5.
+这里引用以下
+erguson J (2005). "The Palmer notation system and its use with personal computer applications". British Dental Journal. 198 (9): 551–3. doi:10.1038/sj.bdj.4812303. PMID 15895048
+
+
+Palmer notation using text utilizes standard keyboard characters to represent the four quadrants of the mouth and the tooth position (1-8 for permanent, A-E for deciduous) from the midline. It uses slashes / and backslashes \ or bracket-like characters to indicate the corner, often written as 3/ (upper right), /3 (upper left), 3\ (lower right), or \3 (lower left).
+
+
+To represent multiple teeth in text, the symbol indicates which quadrant the teeth belong to, with numbers increasing moving away from the midline.
+
+Upper Right Quadrant: 7 6 5 4 3 2 1⏌ (Maxillary right molar to central incisor)
+Upper Left Quadrant: ⎿1 2 3 4 5 6 7 (Maxillary left central incisor to molar)
+Lower Right Quadrant: 7 6 5 4 3 2 1⏋ (Mandibular right molar to central incisor)
+Lower Left Quadrant: ⎾1 2 3 4 5 6 7 (Mandibular left central incisor to molar)
+Multiple Quadrants (Example: All Upper Incisors): 2 1 | 1 2 (Maxillary right lateral/central + left central/lateral)
+
+⏌⎿ ⏋⎾
+中切牙，侧切牙，尖牙，第一前磨牙，第二前磨牙，第一磨牙，第二磨牙，第三磨牙
+
+
+The FDI (Fédération Dentaire Internationale) system is a globally recognized dental numbering method that uses a two-digit code. The first digit identifies the quadrant (section) of the mouth, while the second digit indicates the specific tooth's position from the center, moving outward.
+
+The FDI tooth numbering system (also known as the ISO 3950 notation) is a globally recognized, two-digit system. The first digit identifies the quadrant of the mouth, and the second digit identifies the specific tooth.
+
+1. Quadrant (First Digit)
+The mouth is divided into four quadrants from the patient's perspective:
+1 – Upper Right
+2 – Upper Left
+3 – Lower Left
+4 – Lower Right
+For primary/baby teeth, quadrants are numbered 5, 6, 7, and 8, respectively
+
+2. Tooth Position (Second Digit)Starting from the center of the mouth and moving towards the back, the teeth in each quadrant are numbered from 1 to 8:
+1 – Central Incisor
+2 – Lateral Incisor
+3 – Canine
+4 – First Premolar
+5 – Second Premolar
+6 – First Molar
+7 – Second Molar
+8 – Third Molar (Wisdom tooth)
